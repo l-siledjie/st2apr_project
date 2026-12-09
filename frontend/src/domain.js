@@ -1,25 +1,25 @@
 export const sites = [
   {
-    id: 'PAR',
-    city: 'Paris',
-    name: 'Paris distribution hub',
+    id: 'FR',
+    city: 'Lyon',
+    name: 'Lyon distribution hub',
     country: 'France',
     region: 'Europe',
     owner: 'Camille Laurent',
   },
   {
-    id: 'DLA',
-    city: 'Douala',
-    name: 'Douala distribution hub',
-    country: 'Cameroon',
-    region: 'Africa',
-    owner: 'Nadine Mbarga',
+    id: 'DE',
+    city: 'Frankfurt',
+    name: 'Frankfurt distribution hub',
+    country: 'Germany',
+    region: 'Europe',
+    owner: 'Hans Mueller',
   },
   {
-    id: 'YUL',
-    city: 'Montréal',
-    name: 'Montréal distribution hub',
-    country: 'Canada',
+    id: 'US',
+    city: 'Memphis',
+    name: 'Memphis distribution hub',
+    country: 'United States',
     region: 'North America',
     owner: 'Alex Roy',
   },
@@ -30,9 +30,9 @@ export const medicines = [
   { id: 'LYS', name: 'Lysora', form: 'Oral solution', cold: false, min: 500 },
 ];
 export const clinics = [
-  { id: 'VER', name: 'Verlaine Clinic', city: 'Paris', hub: 'PAR' },
-  { id: 'WOU', name: 'Wouri Medical Centre', city: 'Douala', hub: 'DLA' },
-  { id: 'LAU', name: 'Laurentide Clinic', city: 'Montréal', hub: 'YUL' },
+  { id: 'VER', name: 'Verlaine Clinic', city: 'Lyon', hub: 'FR' },
+  { id: 'MEI', name: 'Meinschaft Medical Centre', city: 'Frankfurt', hub: 'DE' },
+  { id: 'LAU', name: 'Laurentide Clinic', city: 'Memphis', hub: 'US' },
 ];
 export const QA = 'Quality assurance';
 export const DAY = 86400000;
